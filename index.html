@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Secure your exclusive attendance for The Literary Nexus Signature Series featuring distinguished literary personalities in Portland.">
+  <title>The Literary Nexus | Signature Literary Series</title>
+  
+  <!-- Preconnect to Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Merriweather for headings and Open Sans for body copy -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+  
+  <!-- Primary Brand Stylesheet -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <!-- Premium Navigation Header -->
+  <header class="site-header">
+    <div class="header-container">
+      <div class="logo">
+        <a href="#" aria-label="The Literary Nexus Home">
+          <span class="logo-accent">The</span> Literary Nexus
+        </a>
+      </div>
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#featured-authors">Featured Authors</a></li>
+          <li><a href="#schedule-logistics">Schedule &amp; Logistics</a></li>
+          <li><a href="#rsvp-section" class="nav-cta">RSVP Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Phase 2: Hero Section & Dynamic Event Header -->
+    <section class="hero-section" id="hero" aria-label="Featured Engagement Header">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="hero-eyebrow">A Signature Series Engagement</span>
+        <h1 class="hero-title" id="dynamic-hero-title">
+          The Literary Nexus Presents: An Evening of Literary Distinction
+        </h1>
+        <p class="hero-subtitle" id="dynamic-hero-subtitle">
+          Join us for an exclusive gathering of minds and expressions.
+        </p>
+        
+        <!-- Countdown Timer Card -->
+        <div class="countdown-container" aria-live="polite" id="countdown-timer" aria-label="Event countdown timer">
+          <span class="countdown-label">Event Commences In:</span>
+          <div class="countdown-grid">
+            <div class="countdown-card">
+              <span class="countdown-num" id="days-val">--</span>
+              <span class="countdown-unit">Days</span>
+            </div>
+            <div class="countdown-card">
+              <span class="countdown-num" id="hours-val">--</span>
+              <span class="countdown-unit">Hours</span>
+            </div>
+            <div class="countdown-card">
+              <span class="countdown-num" id="minutes-val">--</span>
+              <span class="countdown-unit">Minutes</span>
+            </div>
+            <div class="countdown-card">
+              <span class="countdown-num" id="seconds-val">--</span>
+              <span class="countdown-unit">Seconds</span>
+            </div>
+          </div>
+          <span class="countdown-status" id="countdown-status">Loading event details...</span>
+        </div>
+
+        <a href="#rsvp-section" class="cta-button" id="hero-cta-btn" role="button">
+          Secure Your Exclusive Engagement Slot
+        </a>
+      </div>
+    </section>
+
+    <!-- Phase 3: Featured Literary Personalities Module -->
+    <section class="authors-section" id="featured-authors" aria-labelledby="authors-heading">
+      <div class="section-container">
+        <div class="section-header">
+          <h2 id="authors-heading" class="section-title">Featured Literary Personalities</h2>
+          <p class="section-subtitle">Meet the visionary authors shaping contemporary dialogue and literature.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- Author Grid Loader -->
+        <div class="authors-grid" id="authors-grid-container">
+          <!-- Dynamic cards injected here by JavaScript -->
+          <div class="loading-state">
+            <div class="spinner"></div>
+            <p>Loading author directories...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Phase 4: Engagement Schedule & RSVP Integration -->
+    <section class="engagement-details-section" id="schedule-logistics" aria-labelledby="details-heading">
+      <div class="section-container grid-layout-2">
+        
+        <!-- Schedule Column -->
+        <div class="schedule-column">
+          <h2 id="details-heading" class="column-title">Engagement Schedule</h2>
+          <div class="column-divider"></div>
+          
+          <ul class="schedule-timeline" aria-label="Detailed schedule timeline">
+            <li>
+              <div class="time-marker">07:00 PM</div>
+              <div class="timeline-content">
+                <h4>Doors Open &amp; Welcome Reception</h4>
+                <p>Welcome drinks, ambient classical music, and networking with fellow cultural patrons.</p>
+              </div>
+            </li>
+            <li>
+              <div class="time-marker">07:30 PM</div>
+              <div class="timeline-content">
+                <h4>Author Readings &amp; Panel Discussion</h4>
+                <p>Opening remarks followed by curated excerpts from our featured personalities' latest works.</p>
+              </div>
+            </li>
+            <li>
+              <div class="time-marker">08:30 PM</div>
+              <div class="timeline-content">
+                <h4>Moderated Q&amp;A Session</h4>
+                <p>An interactive dialogue bridging the gap between author vision and audience inquiry.</p>
+              </div>
+            </li>
+            <li>
+              <div class="time-marker">09:00 PM</div>
+              <div class="timeline-content">
+                <h4>Book Signing &amp; Patrons' Reception</h4>
+                <p>Opportunity for personal greetings, book inscriptions, and post-event discussions over fine refreshments.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- RSVP Form Column -->
+        <div class="rsvp-column" id="rsvp-section">
+          <h2 class="column-title">Confirm Attendance</h2>
+          <div class="column-divider"></div>
+          <p class="rsvp-intro-text">Entry to this Signature Series is strictly limited. Please register your professional details below to secure your seat.</p>
+          
+          <form id="rsvp-form" class="rsvp-form" method="POST" action="https://httpbin.org/post">
+            <div class="form-group">
+              <label for="rsvp-name">Full Name <span class="required" aria-hidden="true">*</span></label>
+              <input type="text" id="rsvp-name" name="name" placeholder="Your Full Name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="rsvp-email">Professional Email <span class="required" aria-hidden="true">*</span></label>
+              <input type="email" id="rsvp-email" name="email" placeholder="Your Professional Email" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="rsvp-affiliation">Organization / Affiliation</label>
+              <input type="text" id="rsvp-affiliation" name="affiliation" placeholder="Your Organization/Affiliation (Optional)">
+            </div>
+            
+            <button type="submit" class="submit-button" id="rsvp-submit-btn">
+              Confirm Your Attendance
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Logistics Section -->
+    <section class="logistics-section" aria-labelledby="logistics-heading">
+      <div class="section-container grid-layout-2">
+        <!-- Venue Info -->
+        <div class="venue-info">
+          <h2 id="logistics-heading" class="column-title">Venue &amp; Logistics</h2>
+          <div class="column-divider"></div>
+          
+          <div class="venue-detail">
+            <h3 id="venue-name-val">Portland Grand Ballroom</h3>
+            <p class="venue-address" id="venue-address-val">1200 SW Morrison St, Portland, OR 97205</p>
+          </div>
+          
+          <div class="parking-info">
+            <h4>Parking &amp; Transportation</h4>
+            <ul>
+              <li><strong>Valet Parking:</strong> Premium valet service is available at the SW Morrison Street entrance.</li>
+              <li><strong>Self-Parking:</strong> Public parking garages located within 2 blocks (Smart Park at 10th &amp; Yamhill).</li>
+              <li><strong>Transit:</strong> Located 1 block from the Galleria/SW 10th Ave MAX Light Rail Station.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Venue Map -->
+        <div class="venue-map">
+          <a href="https://maps.google.com/?q=Portland+Grand+Ballroom+1200+SW+Morrison+St+Portland+OR+97205" 
+             target="_blank" 
+             aria-label="Open Portland Grand Ballroom location in Google Maps (opens in new tab)"
+             class="map-link">
+            <div class="map-wrapper">
+              <img data-src="assets/images/venue-map.png" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 400'%3E%3C/svg%3E" alt="Venue Location Map in downtown Portland" class="map-image lazy-load" id="venue-map-img">
+              <div class="map-overlay">
+                <span class="map-overlay-btn">Open Google Maps</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Interactive Modal for Full Profile Bio -->
+  <div class="modal-backdrop" id="bio-modal" role="dialog" aria-modal="true" aria-labelledby="modal-author-name" aria-hidden="true" tabindex="-1">
+    <div class="modal-card">
+      <button class="modal-close-btn" id="modal-close" aria-label="Close profile details">&times;</button>
+      <div class="modal-body">
+        <div class="modal-author-header">
+          <img src="" alt="" class="modal-author-img" id="modal-avatar">
+          <div class="modal-author-title">
+            <h3 id="modal-author-name">Author Name</h3>
+            <p id="modal-author-email" class="modal-author-email">author@example.com</p>
+          </div>
+        </div>
+        <div class="modal-divider"></div>
+        <div class="modal-content">
+          <h4>Literary Focus &amp; Biography</h4>
+          <p id="modal-bio-snippet" class="modal-bio-snippet"></p>
+          <p id="modal-bio-full" class="modal-bio-full"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- RSVP Confirmation Alert Modal -->
+  <div class="modal-backdrop" id="alert-modal" role="dialog" aria-modal="true" aria-labelledby="alert-title" aria-hidden="true" tabindex="-1">
+    <div class="modal-card alert-card">
+      <button class="modal-close-btn" id="alert-close" aria-label="Close announcement">&times;</button>
+      <div class="modal-body text-center">
+        <div class="alert-icon" aria-hidden="true">✓</div>
+        <h3 id="alert-title">RSVP Confirmed</h3>
+        <p id="alert-message">We look forward to seeing you at this Signature Series Engagement.</p>
+        <button class="cta-button alert-btn" id="alert-ok-btn">Return to Event</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-logo">The Literary Nexus</div>
+      <p class="footer-copy">&copy; 2026 The Literary Nexus. All rights reserved. Designed for cultural enrichment.</p>
+    </div>
+  </footer>
+
+  <!-- Core JavaScript Logic -->
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
